@@ -1,0 +1,2 @@
+Python é uma linguagem muito versátil
+Ela pode ser usada em automação e análise de dados
